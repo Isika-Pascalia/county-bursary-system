@@ -16,6 +16,8 @@ import os
 from datetime import timedelta
 from dotenv import load_dotenv
 
+
+
 # Load variables from .env file
 load_dotenv()
 
@@ -57,6 +59,7 @@ INSTALLED_APPS = [
 
     # Local apps
     "users",
+    "applications",
 ]
 
 MIDDLEWARE = [
@@ -142,6 +145,8 @@ MEDIA_URL = "/media/"
 MEDIA_ROOT = os.path.join(BASE_DIR, "media")
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+
 
 
 # Default primary key field type
